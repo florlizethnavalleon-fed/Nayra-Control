@@ -1,0 +1,21 @@
+# Underwater Glider de 2 GDL
+
+Este repositorio contiene los archivos desarrollados como parte del proyecto de tesis:
+
+**Modelado dinámico y control de un underwater glider de dos grados de libertad para monitoreo en lagos de poca profundidad con validación experimental a escala.**
+
+## Descripción del proyecto
+
+El proyecto consiste en el modelado, simulación, instrumentación y validación experimental preliminar de un prototipo de planeador submarino de dos grados de libertad. El sistema está orientado al monitoreo en lagos de poca profundidad, considerando principalmente el movimiento vertical y el ángulo de cabeceo del vehículo.
+
+El prototipo emplea sensores para la adquisición de datos, como una unidad inercial y un sensor de presión, con el fin de analizar el comportamiento dinámico del sistema y validar parcialmente el modelo planteado.
+
+## Contenido del repositorio
+
+Este repositorio incluye archivos relacionados con:
+
+- Códigos de adquisición de datos.
+- Scripts de procesamiento de señales.
+- Simulaciones del modelo dinámico.
+- Datos experimentales preliminares.
+- Archivos complementarios utilizados durante el desarrollo del proyecto.
